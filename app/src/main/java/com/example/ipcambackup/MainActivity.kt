@@ -63,8 +63,8 @@ fun CameraViewerScreen() {
             try {
                 exoPlayer.stop()
                 val mediaSource = RtspMediaSource.Factory()
-                    .setForceUseTcp(true)
-                    .createMediaSource(MediaItem.fromUri(currentRtspUrl))
+    .setForceUseRtpTcp(true)
+    .createMediaSource(MediaItem.fromUri(currentRtspUrl))
                 exoPlayer.setMediaSource(mediaSource)
                 exoPlayer.prepare()
                 exoPlayer.play()
